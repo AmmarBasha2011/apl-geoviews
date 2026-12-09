@@ -1,18 +1,19 @@
 {
-  "name": "geoviews",
-  "version": "1.0.0",
-  "title": "مكتبة geoviews للغة APL",
-  "description": "عرض البيانات الجغرافية. كلمات عربية للغة APL تلف حزمة geoviews.",
-  "entry": "geoviews_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "geoviews"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "geoviews"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-geoviews"
+ "name": "geoviews",
+ "version": "1.0.0",
+ "title": "مكتبة geoviews للغة APL",
+ "description": "عرض البيانات الجغرافية. كلمات عربية للغة APL تلف حزمة geoviews.",
+ "entry": "geoviews_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "geoviews"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "geoviews"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-geoviews",
+ "package": "geoviews"
 }
